@@ -2,6 +2,7 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Status,Type,Area,Priority,In
 7291,,https://github.com/apache/incubator-kie/issues/7291,Drools Sequence: Ensure arriving events only trigger currently waiting sequence steps and do not leak into newly unlocked steps,Rikkola,In progress,,Runtimes,Normal,,Future,M,1,0.5,0.5,1,0.5,0.5,,,2026-11-13,
 6841,,https://github.com/apache/incubator-kie/issues/6841,Review slow tests,tkobayas,In progress,,CI,Major,,Future,M,0.8,0.4,0.4,0.8,0.4,0.4,,,2026-08-05,
 6683,,https://github.com/apache/incubator-kie/issues/6683,drools-journal: vol2 port — durable UnitInstance,pibizza,In progress,,Runtimes,Normal,,Future,L,0,2,0,11,5.4,5.4,,Added some more issues after a review of Mark Proctor,2026-07-08,
+471,,https://github.com/mvel/mvel/issues/471,Review migrated tests and Compatibility.md,tkobayas,In progress,,Runtimes,Major,,Future,M,2,0.2,1.8,2,0.2,1.8,,,2026-11-30,
 97,,https://github.com/tkobayas/drlx-parser/issues/97,DRLX syntax review,tkobayas,In progress,,Docs,Major,,Future,M,0.8,0.4,0.4,0.8,0.4,0.4,,,2026-06-26,
 38,6683,https://github.com/pibizza/drools-journal/issues/38,Unified durability: three-mode journal replacing drools-reliability,pibizza,Next,,Runtimes,Major,,Future,XL,2,,2,2,0,2,,Increased initial estimation. Once it is properly split it will become clearer.,2026-09-09,
 5,,https://github.com/casehubio/engine/issues/5,Drools Expression Engine,treblereel,Next,,Runtimes,Normal,,Future,L,1,0,1,1,0,1,,,2026-09-18,
