@@ -1,4 +1,11 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
+563,225,https://github.com/open-workflow-specification/editor/issues/563,bug: Spacebar does not insert a space in the Dual Editor,"lornakelly,fantonangeli",,Tooling,Major,,2026/Q4,M,0.2,0.4,2026-12-01,,,
+255,214,https://github.com/open-workflow-specification/editor/issues/255,feat: Validate editor against real-world workflows,handreyrc,,Tooling,Normal,,2026/Q4,M,0.2,0.2,2026-12-01,,,
+620,619,https://github.com/quarkiverse/quarkus-flow/issues/620,Create ADR for MCP Integration Design,ricardozanini,,Runtimes,Normal,,2.0.0,M,0.2,0.1,2026-12-01,,,
+1160,,https://github.com/quarkiverse/quarkus-flow/issues/1160,Support Kubernetes ServiceAccount authentication with a read-only flow-service-reader role,ricardozanini,,Cloud,Major,,2.0.0,M,0.5,,2026-12-01,,,NO_TIME_SPENT
+556,,https://github.com/open-workflow-specification/editor/issues/556,feat: handle nested tasks in listen and call async,lornakelly,,Tooling,Normal,,2026/Q4,M,0.2,0.1,2026-12-01,,,
+1185,,https://github.com/quarkiverse/quarkus-flow/issues/1185,`auto-restore` fails in prod mode with `ContextNotActiveException` – persisted instances are not resumed after restart,mathecruz,,,Blocker,,2.0.0,,,,2026-12-01,,,"NO_ESTIMATE, NO_AREA, NO_TIME_SPENT"
+572,,https://github.com/open-workflow-specification/editor/issues/572,bug: Prevent CI runs on main from being cancelled by subsequent merges,fantonangeli,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-01,,,
 1878,,https://github.com/open-workflow-specification/sdk-java/issues/1878,Decouple HTTP and OpenAPI,fjtirado,,Runtimes,Critical,,2026/Q4,L,1,0.8,2026-11-28,,,
 525,225,https://github.com/open-workflow-specification/editor/issues/525,feat: Update Netlify previews to include the Diagram and the Dual Editor,fantonangeli,,Tooling,Major,,2026/Q4,XS,0.1,0.3,2026-11-27,,,
 1173,,https://github.com/quarkiverse/quarkus-flow/issues/1173,Runner images can't use a schema created by the flow-db-migration scripts (missing physical-naming-strategy),mathecruz,,Runtimes,Major,,1.4.0,S,0.1,0.1,2026-11-27,,,
@@ -9,11 +16,10 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiativ
 267,214,https://github.com/open-workflow-specification/editor/issues/267,feat: Bump sdk package and remove temporary workaround,lornakelly,,Tooling,Normal,,2026/Q4,M,0.2,0.1,2026-11-26,,,
 254,214,https://github.com/open-workflow-specification/editor/issues/254,feat: Styling/UX refinements,lornakelly,,Tooling,Normal,,2026/Q4,M,2,2,2026-11-26,,,
 557,225,https://github.com/open-workflow-specification/editor/issues/557,"bug: stuck ""loading"" suggestion on dual editor",fantonangeli,,Tooling,Normal,,2026/Q4,M,0.4,0.1,2026-11-26,,,
-563,225,https://github.com/open-workflow-specification/editor/issues/563,bug: Spacebar does not insert a space in the Dual Editor,"lornakelly,fantonangeli",,Tooling,Major,,2026/Q4,M,0.2,0,2026-11-26,,,
 1868,,https://github.com/open-workflow-specification/sdk-java/issues/1868,Only the last workflow using `schedule.on.all` is started,"mathecruz,fjtirado",,,,,,,,,2026-11-25,,,"NO_ESTIMATE, NO_AREA, NO_PRIORITY, NO_MILESTONE, NO_TIME_SPENT"
 546,,https://github.com/open-workflow-specification/editor/issues/546,bug: Call AsyncAPI showing required fields as optional,handreyrc,,Tooling,Normal,,2026/Q4,M,0.2,0.2,2026-11-24,,,
 232,207,https://github.com/open-workflow-specification/editor/issues/232,feat: Review and increase unit test coverage,kumaradityaraj,,Tooling,Minor,,2026/Q4,M,0.2,0.2,2026-11-21,,,
-236,207,https://github.com/open-workflow-specification/editor/issues/236,feat: Validate editor against real-world workflows,kumaradityaraj,,Tooling,Normal,,2026/Q4,M,0,0,2026-11-21,,,
+236,207,https://github.com/open-workflow-specification/editor/issues/236,feat: Validate editor against more examples,kumaradityaraj,,Tooling,Normal,,2026/Q4,M,0,0,2026-11-21,,,
 538,214,https://github.com/open-workflow-specification/editor/issues/538,bug: Validation error counter inconsistencies in the forms,handreyrc,,Tooling,Normal,,2026/Q4,M,0.5,0.6,2026-11-20,,,
 1161,,https://github.com/quarkiverse/quarkus-flow/issues/1161,Workflow-scoped cross-shard instance discovery for gateway routing,ricardozanini,,Cloud,Major,,1.4.0,M,0.2,0.2,2026-11-19,,,
 1829,,https://github.com/open-workflow-specification/sdk-java/issues/1829,Handle HttpCall output property,fjtirado,,Runtimes,Major,,2.0.0,S,0.3,0.4,2026-11-19,,,
