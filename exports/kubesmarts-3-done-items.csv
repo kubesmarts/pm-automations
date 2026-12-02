@@ -1,6 +1,8 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
 40,37,https://github.com/kubesmarts/logic-operator/issues/40,[M2] Handle pod failures and stale instances,ricardozanini,,Cloud,Major,,v2.0.0-Beta1,,1,,2026-12-01,,,
 88,,https://github.com/kubesmarts/logic-operator/issues/88,Follow up: collect Vector logs from multiple runtime namespaces,wmedvede,,Runtimes,Major,Serverless Logic,v2.0.0-Beta1,,0.2,0.4,2026-12-01,,,
+183,,https://github.com/kubesmarts/logic-apps/issues/183,Standardize configuration keys under logic.apps.<app>,mathecruz,,,,,v2.0.0-Beta1,,,,2026-12-01,,,"NO_ESTIMATE, NO_REMAINING_WORK, NO_AREA, NO_PRIORITY"
+191,,https://github.com/kubesmarts/logic-apps/issues/191,Data Index: restrict Vector `kubernetes_logs` collection to pods managed by the Logic operator  ---,wmedvede,,Runtimes,Normal,,v2.0.0-Beta1,,0.2,0.2,2026-12-01,,,
 55,,https://github.com/kubesmarts/logic-operator/issues/55,Implement ClusterLogicPlatform.spec.runtimeDefaults,wmedvede,,Cloud,Major,Serverless Logic,v2.0.0-Beta1,,0.5,0.6,2026-11-28,,,
 109,,https://github.com/kubesmarts/logic-operator/issues/109,fix: correct the persistence sleepy workflow example output and docs,wmedvede,,Cloud,Normal,,v.2.0.0-Alpha4,,0.2,0.2,2026-11-28,,,
 78,,https://github.com/kubesmarts/logic-apps/issues/78,[M5] MODE 2: Add workflow_application_id field (Elasticsearch),mathecruz,,Cloud,Low,Serverless Logic,v2.0.0-Beta1,,0.5,,2026-11-28,,,NO_TIME_SPENT
