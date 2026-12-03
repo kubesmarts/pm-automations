@@ -1,12 +1,16 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
-40,37,https://github.com/kubesmarts/logic-operator/issues/40,[M2] Handle pod failures and stale instances,ricardozanini,,Cloud,Major,,v2.0.0-Beta1,,1,,2026-12-01,,,
+40,37,https://github.com/kubesmarts/logic-operator/issues/40,[M2] Handle pod failures and stale instances,ricardozanini,,Cloud,Major,,v2.0.0-Beta1,,1,,2026-12-02,,,NO_TIME_SPENT
+183,,https://github.com/kubesmarts/logic-apps/issues/183,Standardize configuration keys under logic.apps.<app>,mathecruz,,Cloud,Normal,,v2.0.0-Beta1,,0.1,0.1,2026-12-02,,,
+78,,https://github.com/kubesmarts/logic-apps/issues/78,[M5] MODE 2: Add workflow_application_id field (Elasticsearch),mathecruz,,Cloud,Low,Serverless Logic,v2.0.0-Beta1,,0.5,0.4,2026-12-02,,,
+79,,https://github.com/kubesmarts/logic-apps/issues/79,[M5] MODE 3: Add workflow_application_id field (Kafka),mathecruz,,Cloud,Low,Serverless Logic,v2.0.0-Beta1,,0.5,0.4,2026-12-02,,,
+38,37,https://github.com/kubesmarts/logic-operator/issues/38,[M2] Implement lease-based routing (instanceId → pod),ricardozanini,,Cloud,Major,Serverless Logic,v.2.0.0-Alpha3,,1,1,2026-12-02,,,
+87,,https://github.com/kubesmarts/logic-apps/issues/87,Fix Data Index Quarkus configuration warnings,mathecruz,,Cloud,Normal,Serverless Logic,v.2.0.0-Alpha3,,0.1,0.1,2026-12-02,,,
+146,,https://github.com/kubesmarts/logic-apps/issues/146,Avoid JSON tree round-trip for input/output in MODE 1 and MODE 3 ingestion,mathecruz,,Cloud,Normal,,v.2.0.0-Alpha4,,0.2,0.2,2026-12-02,,,
+142,,https://github.com/kubesmarts/logic-apps/issues/142,Standardize config property prefix to logic.apps.data-index.*,mathecruz,,Cloud,Normal,,v.2.0.0-Alpha4,,0.1,0.1,2026-12-02,,,
 88,,https://github.com/kubesmarts/logic-operator/issues/88,Follow up: collect Vector logs from multiple runtime namespaces,wmedvede,,Runtimes,Major,Serverless Logic,v2.0.0-Beta1,,0.2,0.4,2026-12-01,,,
-183,,https://github.com/kubesmarts/logic-apps/issues/183,Standardize configuration keys under logic.apps.<app>,mathecruz,,,,,v2.0.0-Beta1,,,,2026-12-01,,,"NO_ESTIMATE, NO_REMAINING_WORK, NO_AREA, NO_PRIORITY"
 191,,https://github.com/kubesmarts/logic-apps/issues/191,Data Index: restrict Vector `kubernetes_logs` collection to pods managed by the Logic operator  ---,wmedvede,,Runtimes,Normal,,v2.0.0-Beta1,,0.2,0.2,2026-12-01,,,
 55,,https://github.com/kubesmarts/logic-operator/issues/55,Implement ClusterLogicPlatform.spec.runtimeDefaults,wmedvede,,Cloud,Major,Serverless Logic,v2.0.0-Beta1,,0.5,0.6,2026-11-28,,,
 109,,https://github.com/kubesmarts/logic-operator/issues/109,fix: correct the persistence sleepy workflow example output and docs,wmedvede,,Cloud,Normal,,v.2.0.0-Alpha4,,0.2,0.2,2026-11-28,,,
-78,,https://github.com/kubesmarts/logic-apps/issues/78,[M5] MODE 2: Add workflow_application_id field (Elasticsearch),mathecruz,,Cloud,Low,Serverless Logic,v2.0.0-Beta1,,0.5,,2026-11-28,,,NO_TIME_SPENT
-79,,https://github.com/kubesmarts/logic-apps/issues/79,[M5] MODE 3: Add workflow_application_id field (Kafka),mathecruz,,Cloud,Low,Serverless Logic,v2.0.0-Beta1,,0.5,,2026-11-28,,,NO_TIME_SPENT
 77,,https://github.com/kubesmarts/logic-apps/issues/77,[M5] MODE 1: Add workflow_application_id column (PostgreSQL),mathecruz,,Cloud,Low,Serverless Logic,v2.0.0-Beta1,,0.5,0.2,2026-11-27,,,
 86,,https://github.com/kubesmarts/logic-apps/issues/86,Support multiple namespaces in Vector kubernetes_logs source,mathecruz,,Cloud,Blocker,Serverless Logic,v2.0.0-Beta1,,0.2,0.2,2026-11-27,,,
 93,,https://github.com/kubesmarts/logic-operator/issues/93,Rename container images to logic-data-index / logic-db-migrator,mathecruz,,Cloud,Blocker,Serverless Logic,v.2.0.0-Alpha4,,0.1,0.1,2026-11-25,,,
