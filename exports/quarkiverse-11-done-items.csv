@@ -1,4 +1,6 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
+235,207,https://github.com/open-workflow-specification/editor/issues/235,feat: Styling/UX refinements,lornakelly,,Tooling,Normal,,2026/Q4,M,0.4,0.6,2026-12-03,,,
+249,214,https://github.com/open-workflow-specification/editor/issues/249,Demo Milestone 2 to the community,lornakelly,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-03,,,
 1160,,https://github.com/quarkiverse/quarkus-flow/issues/1160,Support Kubernetes ServiceAccount authentication with a read-only flow-service-reader role,ricardozanini,,Cloud,Major,,2.0.0,M,0.5,0.5,2026-12-02,,,
 583,,https://github.com/open-workflow-specification/editor/issues/583,bug: Release preparation fails after upgrading Changesets Action to v2,fantonangeli,,Tooling,Blocker,,2026/Q4,,0.1,0.1,2026-12-02,,,
 395,214,https://github.com/open-workflow-specification/editor/issues/395,feat: Disable editing of graph-structural and flow-routing fields,handreyrc,,Tooling,Normal,,2026/Q4,M,0.2,0.2,2026-12-02,,,
