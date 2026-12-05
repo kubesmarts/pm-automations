@@ -1,4 +1,5 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
+471,,https://github.com/mvel/mvel/issues/471,Review migrated tests and Compatibility.md,tkobayas,,Runtimes,Major,,Future,M,2,0.2,2026-12-04,,,
 7311,,https://github.com/apache/incubator-kie/issues/7311,Drools: Consequence with an indexed method-call should work,Rikkola,,Runtimes,Normal,,Future,S,1,0.5,2026-11-26,,,
 7321,,https://github.com/apache/incubator-kie/issues/7321,[Drools] Non-ASCII char literals (> 127) are truncated by ClassGenerator in JIT-compiled constraints,Rikkola,,Runtimes,Normal,,Future,XS,1,0.5,2026-11-26,,,
 284,,https://github.com/casehubio/engine/issues/284,Implement Kubernetes Secrets integration for SecretManager SPI,treblereel,,Runtimes,Normal,,Future,M,1,0,2026-11-19,,,
