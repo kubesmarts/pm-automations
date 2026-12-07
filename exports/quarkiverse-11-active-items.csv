@@ -19,7 +19,7 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Status,Type,Area,Priority,In
 1013,,https://github.com/quarkiverse/quarkus-flow/issues/1013,Correlate flow lifecycle logs with the active OpenTelemetry trace,wmedvede,In progress,,,,,2.0.0-CR2,,,,,0,0,0,,,2026-12-02,"NO_ESTIMATE, NO_REMAINING_WORK, NO_AREA, NO_PRIORITY"
 914,,https://github.com/quarkiverse/quarkus-flow/issues/914,Redesign ForTask fluent DSL so 'in' cannot be forgotten (compile-time safety),fjtirado,Backlog,,,,,2.0.0-CR2,,,,,0,0,0,,,2026-12-02,
 909,,https://github.com/quarkiverse/quarkus-flow/issues/909,DevUI: allow triggering a workflow via CloudEvent (for schedule.on event-driven workflows),mathecruz,Backlog,,Tooling,Normal,,2.0.0-CR3,,1,,,1,0,0,,,2026-12-02,
-874,,https://github.com/quarkiverse/quarkus-flow/issues/874,Race condition in WorkflowInstrumentationContext.findEnclosingParentContext() causes NPE,wmedvede,Backlog,,,,,2.0.0-CR1,,,,,0,0,0,,,2026-12-02,
+874,,https://github.com/quarkiverse/quarkus-flow/issues/874,Race condition in WorkflowInstrumentationContext.findEnclosingParentContext() causes NPE,wmedvede,Backlog,,,,,2.0.0-CR2,,,,,0,0,0,,,2026-12-07,
 811,,https://github.com/quarkiverse/quarkus-flow/issues/811,feat: Bump diagram editor package,lornakelly,Next,,Tooling,Critical,,Future,S,0.2,,0.2,0.2,0,0.2,,,2026-11-25,
 671,606,https://github.com/quarkiverse/quarkus-flow/issues/671,"[OIDC] Phase 1: Token propagation, token exchange caching/lifecycle and proactive refresh",mathecruz,In progress,,Runtimes,Major,,Logic v2,L,1,,0.5,1,0,0.5,,,2026-12-03,
 630,,https://github.com/quarkiverse/quarkus-flow/issues/630,"`@ScheduleOn`: support the full spec event consumption strategy, event filters, and correlation",mathecruz,Backlog,,Runtimes,Normal,,2.0.0-CR3,,1,,,1,0,0,,,2026-12-02,
@@ -59,7 +59,6 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Status,Type,Area,Priority,In
 250,214,https://github.com/open-workflow-specification/editor/issues/250,feat: Review & improve documentation before release,kumaradityaraj,Next,,Tooling,Minor,,2026/Q4,S,0.2,0,0.2,0.2,0,0.2,,,2026-11-05,
 248,214,https://github.com/open-workflow-specification/editor/issues/248,Blog: Milestone 2 release announcement,lornakelly,Next,,Tooling,Normal,,2026/Q4,S,0.1,0,0.1,0.1,0,0.1,,,2026-12-03,
 231,207,https://github.com/open-workflow-specification/editor/issues/231,feat: Review & improve documentation ,kumaradityaraj,Next,,Tooling,Minor,,2026/Q4,S,0.2,,0.2,0.2,0,0.2,,,2026-11-12,
-229,207,https://github.com/open-workflow-specification/editor/issues/229,Blog: Milestone 1 release announcement,fantonangeli,In review,,Tooling,Normal,,2026/Q4,S,0.2,,0.2,0.2,0,0.2,,,2026-12-05,
 228,207,https://github.com/open-workflow-specification/editor/issues/228,Evaluate Schema-driven autocomplete / IntelliSense,kumaradityaraj,In progress,,Tooling,Normal,,2026/Q4,M,0.2,,0.2,0.2,0,0.2,,This is dependant on what volar is capable of which we will discover as we implement,2026-11-21,
 225,207,https://github.com/open-workflow-specification/editor/issues/225,feat: Scaffold Dual-editor package with resizable split-view layout,fantonangeli,Next,,Tooling,Normal,,2026/Q3,M,0,,0,3.5,3,0.4,,,2026-08-29,
 223,207,https://github.com/open-workflow-specification/editor/issues/223,feat: Scaffold the text-editor workspace package,fantonangeli,Next,,Tooling,Normal,,2026/Q3,M,0,,0,3.6,3.3,0.5,,,2026-08-29,
