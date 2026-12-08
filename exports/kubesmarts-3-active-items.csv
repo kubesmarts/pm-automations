@@ -1,5 +1,4 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Status,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Remaining Work,Σ Estimate,Σ Time Spent,Σ Remaining Work,External Reference,Comments,Reporting Date,Alerts
-176,,https://github.com/kubesmarts/logic-apps/issues/176,"docs: restructure component docs around the images, following Diátaxis",mathecruz,In progress,,Cloud,Normal,,v2.0.0-Beta1,,0.4,0.3,0.1,0.4,0.3,0.1,,,2026-12-02,
 172,,https://github.com/kubesmarts/logic-apps/issues/172,Document db-migrator,mathecruz,Backlog,,,,,v2.0.0-Beta1,,,,,0,0,0,,,2026-11-25,
 171,,https://github.com/kubesmarts/logic-apps/issues/171,Run db-migrator from the Helm chart,mathecruz,Backlog,,Docs,Normal,,v2.0.0-Beta1,,0.3,,,0.3,0,0,,,2026-11-25,
 170,,https://github.com/kubesmarts/logic-apps/issues/170,"Support OIDC, API key, and NONE security modes for Data Index",mathecruz,Backlog,,Cloud,Blocker,Serverless Logic,v2.0.0-Beta2,,,,,0,0,0,,,2026-11-28,

@@ -1,5 +1,9 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
-229,207,https://github.com/open-workflow-specification/editor/issues/229,Blog: Milestone 1 release announcement,fantonangeli,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-07,,,NO_TIME_SPENT
+229,207,https://github.com/open-workflow-specification/editor/issues/229,Blog: Milestone 1 release announcement,fantonangeli,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-08,,,
+397,214,https://github.com/open-workflow-specification/editor/issues/397,feat: Hide irrelevant fields in side panel forms,handreyrc,,Tooling,Normal,,2026/Q4,M,0.4,0.4,2026-12-08,,,
+223,207,https://github.com/open-workflow-specification/editor/issues/223,feat: Scaffold the text-editor workspace package,fantonangeli,,Tooling,Normal,,2026/Q3,M,0,,2026-12-08,,,
+225,207,https://github.com/open-workflow-specification/editor/issues/225,feat: Scaffold Dual-editor package with resizable split-view layout,fantonangeli,,Tooling,Normal,,2026/Q3,M,0,,2026-12-08,,,
+289,207,https://github.com/open-workflow-specification/editor/issues/289,feat: Scaffold the language-service workspace package,fantonangeli,,Tooling,Normal,,2026/Q3,M,0,,2026-12-08,,,
 1201,,https://github.com/quarkiverse/quarkus-flow/issues/1201,"bug: Generated agentic input schema types BigDecimal/BigInteger as object, so agent calls fail validation",mathecruz,,Runtimes,Blocker,,2.0.0,S,0.2,0.2,2026-12-05,,,
 1185,,https://github.com/quarkiverse/quarkus-flow/issues/1185,`auto-restore` fails in prod mode with `ContextNotActiveException` – persisted instances are not resumed after restart,mathecruz,,Runtimes,Blocker,,2.0.0,M,0.4,0.4,2026-12-05,,,
 230,207,https://github.com/open-workflow-specification/editor/issues/230,Demo Milestone 1 to the community,fantonangeli,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-05,,,
