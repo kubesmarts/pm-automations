@@ -1,4 +1,6 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
+172,,https://github.com/kubesmarts/logic-apps/issues/172,Document db-migrator,mathecruz,,Docs,Normal,,v2.0.0-Beta1,,0.2,0.2,2026-12-11,,,
+99,,https://github.com/kubesmarts/logic-operator/issues/99,README gateway ingress example uses `className` instead of `ingressClassName`,mathecruz,,Docs,Normal,,v2.0.0-Beta1,,0.1,0.1,2026-12-11,,,
 176,,https://github.com/kubesmarts/logic-apps/issues/176,"docs: restructure component docs around the images, following Diátaxis",mathecruz,,Cloud,Normal,,v2.0.0-Beta1,,0.4,0.3,2026-12-08,,,
 40,37,https://github.com/kubesmarts/logic-operator/issues/40,[M2] Handle pod failures and stale instances,ricardozanini,,Cloud,Major,,v2.0.0-Beta1,,1,0.5,2026-12-03,,,
 39,37,https://github.com/kubesmarts/logic-operator/issues/39,[M2] Route operations to discovered pod,wmedvede,,Cloud,Major,Serverless Logic,v2.0.0-Beta1,,0.5,0.2,2026-12-03,,,

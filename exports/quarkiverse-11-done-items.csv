@@ -1,4 +1,22 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
+348,344,https://github.com/open-workflow-specification/editor/issues/348,feat: Fork Task field coverage and functionality,handreyrc,,Tooling,Normal,,2026/Q4,S,0.2,0.2,2026-12-11,,,
+346,344,https://github.com/open-workflow-specification/editor/issues/346,feat: Do Task field coverage and functionality,lornakelly,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-11,,,
+347,344,https://github.com/open-workflow-specification/editor/issues/347,feat: Emit Task field coverage and functionality,lornakelly,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-11,,,
+350,344,https://github.com/open-workflow-specification/editor/issues/350,feat: Listen Task field coverage and functionality,lornakelly,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-11,,,
+356,344,https://github.com/open-workflow-specification/editor/issues/356,feat: Wait Task field coverage and functionality,lornakelly,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-11,,,
+589,,https://github.com/open-workflow-specification/editor/issues/589,bug: Investigate and re-enable the skipped Diagram Editor empty state test,kumaradityaraj,,Tooling,Normal,,Future,,0.2,0.2,2026-12-11,,,"NO_ESTIMATE, NO_REMAINING_WORK"
+1840,,https://github.com/open-workflow-specification/sdk-java/issues/1840,Preserve the document URL and resolve relative server URLs,fjtirado,,Runtimes,Normal,,2.0.0-CR2,S,0.1,0.1,2026-12-11,,,
+1870,,https://github.com/open-workflow-specification/sdk-java/issues/1870,URI template in event filter `source` throws `UnsupportedOperationException`,fjtirado,,Runtimes,Normal,,2.0.0-CR2,S,0.1,,2026-12-11,,,NO_TIME_SPENT
+602,344,https://github.com/open-workflow-specification/editor/issues/602,bug: Basic Authentication Policy Secret variant is not loaded properly in the form,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-11,,,
+610,,https://github.com/open-workflow-specification/editor/issues/610,feat: Hardcode diagram to read only in Dual editor,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-11,,,
+1232,,https://github.com/quarkiverse/quarkus-flow/issues/1232,Fix native mode for DSL lambdas and workflow definition validation,mathecruz,,,,,,,,,2026-12-11,,,"NO_ESTIMATE, NO_REMAINING_WORK, NO_AREA, NO_PRIORITY, NO_MILESTONE"
+731,606,https://github.com/quarkiverse/quarkus-flow/issues/731,Improve OIDC implementation DX by delegating to quarkus-oidc-client,ricardozanini,,Runtimes,Blocker,,,M,0.4,1,2026-12-10,,,NO_MILESTONE
+633,606,https://github.com/quarkiverse/quarkus-flow/issues/633,[OIDC] Phase 0 — Validation & Proof of Concept,mathecruz,,Runtimes,Normal,,,M,0.4,0.3,2026-12-10,,,NO_MILESTONE
+607,606,https://github.com/quarkiverse/quarkus-flow/issues/607,ADR: Token Propagation and Exchange Design,ricardozanini,,Runtimes,Major,,,M,1,0.8,2026-12-10,,,NO_MILESTONE
+480,,https://github.com/open-workflow-specification/editor/issues/480,docs: Blog post introducing the Text Editor and IntelliSense features,fantonangeli,,Tooling,Normal,,2026/Q4,M,0.4,0.4,2026-12-10,,,
+376,,https://github.com/quarkiverse/quarkus-flow/issues/376,Avoid hardcoding application URI in DevUIJsonRPCTest tests,mathecruz,,Runtimes,Major,,Future,M,1,0.2,2026-12-10,,,
+353,344,https://github.com/open-workflow-specification/editor/issues/353,feat: Set Task field coverage and functionality,lornakelly,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-10,,,
+1901,,https://github.com/open-workflow-specification/sdk-java/issues/1901,Convert lambda to method reference when possible.,fjtirado,,Runtimes,Minor,,2.0.0-CR2,S,0.1,0.1,2026-12-10,,,NO_DESCRIPTION
 345,344,https://github.com/open-workflow-specification/editor/issues/345,feat: Call Task field coverage and functionality,lornakelly,,Tooling,Normal,,2026/Q4,S,0.2,0.2,2026-12-09,,,
 229,207,https://github.com/open-workflow-specification/editor/issues/229,Blog: Milestone 1 release announcement,fantonangeli,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-08,,,
 397,214,https://github.com/open-workflow-specification/editor/issues/397,feat: Hide irrelevant fields in side panel forms,handreyrc,,Tooling,Normal,,2026/Q4,M,0.4,0.4,2026-12-08,,,
@@ -262,7 +280,6 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiativ
 257,,https://github.com/open-workflow-specification/editor/issues/257,Task: Deprecate old serverlessworkflow package,fantonangeli,,Tooling,Critical,,1.0.0,XS,0.2,0.1,2026-08-12,,,
 266,,https://github.com/open-workflow-specification/editor/issues/266,Task: Publish MVP package,fantonangeli,,Tooling,Critical,,1.0.0,M,0.2,0.2,2026-08-12,,,
 750,,https://github.com/quarkiverse/quarkus-flow/issues/750,bug: When a parallel agent is used as a subagent of another workflow it hangs forever,ricardozanini,,Runtimes,Blocker,,1.0.0,S,0.4,0.1,2026-08-12,,,
-731,,https://github.com/quarkiverse/quarkus-flow/issues/731,Improve OIDC implementation DX by delegating to quarkus-oidc-client,ricardozanini,,Runtimes,Blocker,,1.0.0,M,0.4,1.0,2026-08-12,,,
 737,,https://github.com/quarkiverse/quarkus-flow/issues/737,docs: Documentation uses wrong camelCase property for persistence auto-restore,gmunozfe,,Docs,Major,,1.0.0,S,0.1,0.1,2026-08-12,,,
 733,,https://github.com/quarkiverse/quarkus-flow/issues/733,"bug: Default ""false"" is not permitted for MSSQL and Oracle",gmunozfe,,Runtimes,Major,,1.0.0,S,0.2,0.2,2026-08-12,,,
 739,,https://github.com/quarkiverse/quarkus-flow/issues/739,bug: Durable Kubernetes readiness config property is reported as unrecognized,gmunozfe,,Cloud,Major,,1.0.0,S,0.2,0.2,2026-08-12,,,
@@ -315,7 +332,6 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiativ
 1516,,https://github.com/serverlessworkflow/sdk-java/issues/1516,Replace `sulky-ulid` with `ulid-creator`,ricardozanini,,Runtimes,Blocker,,1.0,XS,0.1,0.1,2026-07-09,,,
 49,,https://github.com/quarkiverse/quarkus-flow/issues/49,epic: Add Workflow Management Console,ricardozanini,,Tooling,Minor,,2026/Q2,L,4.0,2.4,2026-07-09,,,
 195,,https://github.com/open-workflow-specification/editor/issues/195,feat: Review & improve documentation before release,handreyrc,,Tooling,Normal,,2026/Q2,S,0.2,0.2,2026-07-08,,,
-633,,https://github.com/quarkiverse/quarkus-flow/issues/633,[OIDC] Phase 0 — Validation & Proof of Concept,mathecruz,,Runtimes,Normal,,2026/Q2,M,0.4,0.3,2026-07-07,,,
 128,,https://github.com/serverlessworkflow/editor/issues/128,feat: Implement tooltip on custom call type,kumaradityaraj,,Tooling,Normal,,2026/Q2,M,0.4,0.8,2026-07-06,,,
 143,,https://github.com/serverlessworkflow/editor/issues/143,feat: Styling tweaks and visual refinements,lornakelly,,Tooling,Normal,,2026/Q2,M,0.4,0.4,2026-07-06,,Rough estimate,
 156,,https://github.com/serverlessworkflow/editor/issues/156,bug: Unpinned tag for a non-immutable Action in workflow,fantonangeli,,Tooling,Major,,2026/Q2,S,0.2,0.1,2026-07-06,,,
@@ -379,7 +395,6 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiativ
 629,,https://github.com/quarkiverse/quarkus-flow/issues/629,durable-kubernetes: Auto-detect Kubernetes environment and skip API calls when not available,ricardozanini,,Runtimes,Major,,2026/Q2,XS,0.1,0.1,2026-06-16,,,
 1451,,https://github.com/serverlessworkflow/sdk-java/issues/1451,Improve WaitTask DSL ergonomics and fix WaitExecutor duration literal bug,ricardozanini,,Runtimes,Major,,2026/Q2,S,0.1,0.1,2026-06-13,,,
 96,,https://github.com/serverlessworkflow/editor/issues/96,feat: Parse and store SDK validation errors in state,handreyrc,,Tooling,Normal,,2026/Q2,M,0.6,0.6,2026-06-12,,,
-607,,https://github.com/quarkiverse/quarkus-flow/issues/607,ADR: Token Propagation and Exchange Design,ricardozanini,,Runtimes,Major,,2026/Q2,M,1.0,0.8,2026-06-11,,,
 626,,https://github.com/quarkiverse/quarkus-flow/issues/626,Investigate Quarkus Platform member update PRs,baldimir,,CI,Normal,,2026/Q2,S,0.2,0.2,2026-06-11,,,
 50,,https://github.com/serverlessworkflow/editor/issues/50,Spike: Design for workflow diagram,lornakelly,,Tooling,Major,,2026/Q2,M,1.0,2.0,2026-06-10,,,
 583,,https://github.com/quarkiverse/quarkus-flow/issues/583,Fix Quarkus Ecosystem and Native Nightly CI,mathecruz,,CI,Major,,2026/Q2,M,0.4,0.6,2026-06-10,,,
