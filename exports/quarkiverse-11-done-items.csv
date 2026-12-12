@@ -1,15 +1,19 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
+589,,https://github.com/open-workflow-specification/editor/issues/589,bug: Investigate and re-enable the skipped Diagram Editor empty state test,kumaradityaraj,,Tooling,Normal,,Future,,0.2,0.2,2026-12-12,,,
+1232,,https://github.com/quarkiverse/quarkus-flow/issues/1232,Fix native mode for DSL lambdas and workflow definition validation,mathecruz,,,,,,,,,2026-12-12,,,"NO_AREA, NO_PRIORITY, NO_MILESTONE, CHILDREN_STATUS"
+352,344,https://github.com/open-workflow-specification/editor/issues/352,feat: Run Task field coverage and functionality,handreyrc,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-12,,,
+351,344,https://github.com/open-workflow-specification/editor/issues/351,feat: Raise Task field coverage and functionality,handreyrc,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-12,,,
+349,344,https://github.com/open-workflow-specification/editor/issues/349,feat: For Task field coverage and functionality,handreyrc,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-12,,,
+1221,,https://github.com/quarkiverse/quarkus-flow/issues/1221,bug: Build failure after move to 1.5.0,mathecruz,,,,,2.0.0-CR2,,,,2026-12-12,,,"NO_ESTIMATE, NO_AREA, NO_PRIORITY, NO_TIME_SPENT"
 348,344,https://github.com/open-workflow-specification/editor/issues/348,feat: Fork Task field coverage and functionality,handreyrc,,Tooling,Normal,,2026/Q4,S,0.2,0.2,2026-12-11,,,
 346,344,https://github.com/open-workflow-specification/editor/issues/346,feat: Do Task field coverage and functionality,lornakelly,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-11,,,
 347,344,https://github.com/open-workflow-specification/editor/issues/347,feat: Emit Task field coverage and functionality,lornakelly,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-11,,,
 350,344,https://github.com/open-workflow-specification/editor/issues/350,feat: Listen Task field coverage and functionality,lornakelly,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-11,,,
 356,344,https://github.com/open-workflow-specification/editor/issues/356,feat: Wait Task field coverage and functionality,lornakelly,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-11,,,
-589,,https://github.com/open-workflow-specification/editor/issues/589,bug: Investigate and re-enable the skipped Diagram Editor empty state test,kumaradityaraj,,Tooling,Normal,,Future,,0.2,0.2,2026-12-11,,,"NO_ESTIMATE, NO_REMAINING_WORK"
 1840,,https://github.com/open-workflow-specification/sdk-java/issues/1840,Preserve the document URL and resolve relative server URLs,fjtirado,,Runtimes,Normal,,2.0.0-CR2,S,0.1,0.1,2026-12-11,,,
 1870,,https://github.com/open-workflow-specification/sdk-java/issues/1870,URI template in event filter `source` throws `UnsupportedOperationException`,fjtirado,,Runtimes,Normal,,2.0.0-CR2,S,0.1,,2026-12-11,,,NO_TIME_SPENT
 602,344,https://github.com/open-workflow-specification/editor/issues/602,bug: Basic Authentication Policy Secret variant is not loaded properly in the form,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-11,,,
 610,,https://github.com/open-workflow-specification/editor/issues/610,feat: Hardcode diagram to read only in Dual editor,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-11,,,
-1232,,https://github.com/quarkiverse/quarkus-flow/issues/1232,Fix native mode for DSL lambdas and workflow definition validation,mathecruz,,,,,,,,,2026-12-11,,,"NO_ESTIMATE, NO_REMAINING_WORK, NO_AREA, NO_PRIORITY, NO_MILESTONE"
 731,606,https://github.com/quarkiverse/quarkus-flow/issues/731,Improve OIDC implementation DX by delegating to quarkus-oidc-client,ricardozanini,,Runtimes,Blocker,,,M,0.4,1,2026-12-10,,,NO_MILESTONE
 633,606,https://github.com/quarkiverse/quarkus-flow/issues/633,[OIDC] Phase 0 — Validation & Proof of Concept,mathecruz,,Runtimes,Normal,,,M,0.4,0.3,2026-12-10,,,NO_MILESTONE
 607,606,https://github.com/quarkiverse/quarkus-flow/issues/607,ADR: Token Propagation and Exchange Design,ricardozanini,,Runtimes,Major,,,M,1,0.8,2026-12-10,,,NO_MILESTONE
