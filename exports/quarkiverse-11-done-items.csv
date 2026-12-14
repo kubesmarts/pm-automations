@@ -1,4 +1,13 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
+480,,https://github.com/open-workflow-specification/editor/issues/480,docs: Blog post introducing the Text Editor and IntelliSense features,fantonangeli,,Tooling,Normal,,Future,M,0.4,0.4,2026-12-14,,,
+1048,,https://github.com/quarkiverse/quarkus-flow/issues/1048,Update example SQL after latest DB changes,gmunozfe,,Runtimes,Normal,,2.0.0,S,4,1,2026-12-14,,,
+604,344,https://github.com/open-workflow-specification/editor/issues/604,bug: Inconsistent metadata content handling,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-14,,,
+605,344,https://github.com/open-workflow-specification/editor/issues/605,"bug: input.from, output.as and export.as start on the object variant when added",lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-14,,,
+606,344,https://github.com/open-workflow-specification/editor/issues/606,bug:  Add item button shows a doubled plus sign,lornakelly,,Tooling,Normal,,2026/Q4,S,0,0,2026-12-14,,,
+623,344,https://github.com/open-workflow-specification/editor/issues/623,"bug: Common fields input.from, output.as and export.as object variants content is not handled properly",lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-14,,,
+624,344,https://github.com/open-workflow-specification/editor/issues/624,bug: Run task port field key with a numeric value is lost,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-14,,,
+625,344,https://github.com/open-workflow-specification/editor/issues/625,bug: Run task  lifetime > after is only required when cleanup is set eventually,lornakelly,,Tooling,Normal,,2026/Q4,S,0,0,2026-12-14,,,
+626,344,https://github.com/open-workflow-specification/editor/issues/626,bug: Run task script arguments: an entry with a numeric key saves an array of nulls,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-14,,,
 589,,https://github.com/open-workflow-specification/editor/issues/589,bug: Investigate and re-enable the skipped Diagram Editor empty state test,kumaradityaraj,,Tooling,Normal,,Future,,0.2,0.2,2026-12-12,,,
 1232,,https://github.com/quarkiverse/quarkus-flow/issues/1232,Fix native mode for DSL lambdas and workflow definition validation,mathecruz,,,,,,,,,2026-12-12,,,"NO_AREA, NO_PRIORITY, NO_MILESTONE, CHILDREN_STATUS"
 352,344,https://github.com/open-workflow-specification/editor/issues/352,feat: Run Task field coverage and functionality,handreyrc,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-12,,,
@@ -17,7 +26,6 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiativ
 731,606,https://github.com/quarkiverse/quarkus-flow/issues/731,Improve OIDC implementation DX by delegating to quarkus-oidc-client,ricardozanini,,Runtimes,Blocker,,,M,0.4,1,2026-12-10,,,NO_MILESTONE
 633,606,https://github.com/quarkiverse/quarkus-flow/issues/633,[OIDC] Phase 0 — Validation & Proof of Concept,mathecruz,,Runtimes,Normal,,,M,0.4,0.3,2026-12-10,,,NO_MILESTONE
 607,606,https://github.com/quarkiverse/quarkus-flow/issues/607,ADR: Token Propagation and Exchange Design,ricardozanini,,Runtimes,Major,,,M,1,0.8,2026-12-10,,,NO_MILESTONE
-480,,https://github.com/open-workflow-specification/editor/issues/480,docs: Blog post introducing the Text Editor and IntelliSense features,fantonangeli,,Tooling,Normal,,2026/Q4,M,0.4,0.4,2026-12-10,,,
 376,,https://github.com/quarkiverse/quarkus-flow/issues/376,Avoid hardcoding application URI in DevUIJsonRPCTest tests,mathecruz,,Runtimes,Major,,Future,M,1,0.2,2026-12-10,,,
 353,344,https://github.com/open-workflow-specification/editor/issues/353,feat: Set Task field coverage and functionality,lornakelly,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-10,,,
 1901,,https://github.com/open-workflow-specification/sdk-java/issues/1901,Convert lambda to method reference when possible.,fjtirado,,Runtimes,Minor,,2.0.0-CR2,S,0.1,0.1,2026-12-10,,,NO_DESCRIPTION
@@ -54,7 +62,6 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiativ
 1166,,https://github.com/quarkiverse/quarkus-flow/issues/1166,Move per-workflow instances endpoints to /q/flow/instances/{namespace}/{name}[/{version}],mathecruz,,Runtimes,Critical,,1.4.0,M,0.2,0.2,2026-11-27,,,
 564,,https://github.com/open-workflow-specification/editor/issues/564,feat: Hide node handles in edit and read-only modes,handreyrc,,Tooling,Normal,,2026/Q4,XS,0.1,0.1,2026-11-27,,,
 234,207,https://github.com/open-workflow-specification/editor/issues/234,feat: Assess and improve accessibility,kumaradityaraj,,Tooling,Minor,,2026/Q4,M,0.2,0.2,2026-11-26,,,
-1048,,https://github.com/quarkiverse/quarkus-flow/issues/1048,Update example SQL after latest DB changes,gmunozfe,,Runtimes,Normal,,2.0.0,S,,1,2026-11-26,,,NO_ESTIMATE
 267,214,https://github.com/open-workflow-specification/editor/issues/267,feat: Bump sdk package and remove temporary workaround,lornakelly,,Tooling,Normal,,2026/Q4,M,0.2,0.1,2026-11-26,,,
 254,214,https://github.com/open-workflow-specification/editor/issues/254,feat: Styling/UX refinements,lornakelly,,Tooling,Normal,,2026/Q4,M,2,2,2026-11-26,,,
 557,225,https://github.com/open-workflow-specification/editor/issues/557,"bug: stuck ""loading"" suggestion on dual editor",fantonangeli,,Tooling,Normal,,2026/Q4,M,0.4,0.1,2026-11-26,,,
