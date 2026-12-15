@@ -1,4 +1,7 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
+88,,https://github.com/kubesmarts/logic-operator/issues/88,Follow up: collect Vector logs from multiple runtime namespaces,wmedvede,,Runtimes,Major,Serverless Logic,v2.0.0-Beta1,,0.2,0.4,2026-12-15,,,
+99,,https://github.com/kubesmarts/logic-operator/issues/99,README gateway ingress example uses `className` instead of `ingressClassName`,ricardozanini,,Docs,Normal,,v2.0.0-Beta1,,0.1,0.1,2026-12-15,,,
+200,,https://github.com/kubesmarts/logic-apps/issues/200,Data Index (Elasticsearch): getWorkflowInstances without limit silently returns at most 10 results,mathecruz,,Cloud,,,v2.0.0-Beta2,,0.4,,2026-12-15,,,"NO_PRIORITY, NO_TIME_SPENT"
 37,,https://github.com/kubesmarts/logic-operator/issues/37,[M2] [EPIC] Sticky Session Routing - Operations Support,ricardozanini,,Cloud,Major,,v2.0.0-Beta1,,,,2026-12-12,,,
 114,,https://github.com/kubesmarts/logic-operator/issues/114,Stamp version labels (and image digests) on all operator-managed components,wmedvede,,Cloud,Major,Serverless Logic,v2.0.0-Beta1,,0.4,0.6,2026-12-12,,,
 129,,https://github.com/kubesmarts/logic-operator/issues/129,feat(operator): resolve component images from RELATED_IMAGE_* environment variables for OLM compliance,wmedvede,,Cloud,Normal,,v2.0.0-Beta1,,0.2,0.2,2026-12-12,,,

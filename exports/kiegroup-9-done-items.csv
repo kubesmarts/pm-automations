@@ -1,4 +1,5 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
+6841,,https://github.com/apache/incubator-kie/issues/6841,Review slow tests,tkobayas,,CI,Major,,Future,M,0.8,0.4,2026-12-15,,,
 335,,https://github.com/casehubio/agency/issues/335,Restore Windows native speech integration tests,treblereel,,Runtimes,Normal,,Future,S,0.4,0,2026-12-13,,,
 471,,https://github.com/mvel/mvel/issues/471,Review migrated tests and Compatibility.md,tkobayas,,Runtimes,Major,,Future,M,2,0.2,2026-12-04,,,
 7311,,https://github.com/apache/incubator-kie/issues/7311,Drools: Consequence with an indexed method-call should work,Rikkola,,Runtimes,Normal,,Future,S,1,0.5,2026-11-26,,,

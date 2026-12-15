@@ -1,4 +1,13 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
+1232,,https://github.com/quarkiverse/quarkus-flow/issues/1232,Fix native mode for DSL lambdas and workflow definition validation,mathecruz,,Runtimes,Critical,,2.0.0-CR2,M,0.3,0.3,2026-12-15,,,CHILDREN_STATUS
+1221,,https://github.com/quarkiverse/quarkus-flow/issues/1221,bug: Build failure after move to 1.5.0,mathecruz,,Runtimes,Critical,,2.0.0-CR2,S,0.2,0.2,2026-12-15,,,
+633,606,https://github.com/quarkiverse/quarkus-flow/issues/633,[OIDC] Phase 0 — Validation & Proof of Concept,mathecruz,,Runtimes,Normal,,Logic v2,M,0.4,0.3,2026-12-15,,,
+622,344,https://github.com/open-workflow-specification/editor/issues/622,bug: For task 'in' variants content is not handled properly,handreyrc,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-15,,,
+355,344,https://github.com/open-workflow-specification/editor/issues/355,feat: Try/Catch Task field coverage and functionality,handreyrc,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-15,,,
+354,344,https://github.com/open-workflow-specification/editor/issues/354,feat: Switch Task field coverage and functionality,handreyrc,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-15,,,
+1904,,https://github.com/open-workflow-specification/sdk-java/issues/1904,DefaultResourceLoader: NullPointerException instead of a validation error for file: URIs without an absolute path,fjtirado,,Runtimes,Normal,,2.0.0-CR2,S,0.2,0.1,2026-12-15,,,
+603,344,https://github.com/open-workflow-specification/editor/issues/603,bug: setContent() does not cause opened side panel form content refresh,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-15,,,
+1913,,https://github.com/open-workflow-specification/sdk-java/issues/1913,JQExpressionFActory to accept EnvironmentBuilder rather than Environment supplier,fjtirado,,Runtimes,Major,,2.0.0-CR2,S,0.1,0.1,2026-12-15,,,
 480,,https://github.com/open-workflow-specification/editor/issues/480,docs: Blog post introducing the Text Editor and IntelliSense features,fantonangeli,,Tooling,Normal,,Future,M,0.4,0.4,2026-12-14,,,
 1048,,https://github.com/quarkiverse/quarkus-flow/issues/1048,Update example SQL after latest DB changes,gmunozfe,,Runtimes,Normal,,2.0.0,S,4,1,2026-12-14,,,
 604,344,https://github.com/open-workflow-specification/editor/issues/604,bug: Inconsistent metadata content handling,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-14,,,
@@ -9,11 +18,9 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiativ
 625,344,https://github.com/open-workflow-specification/editor/issues/625,bug: Run task  lifetime > after is only required when cleanup is set eventually,lornakelly,,Tooling,Normal,,2026/Q4,S,0,0,2026-12-14,,,
 626,344,https://github.com/open-workflow-specification/editor/issues/626,bug: Run task script arguments: an entry with a numeric key saves an array of nulls,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-14,,,
 589,,https://github.com/open-workflow-specification/editor/issues/589,bug: Investigate and re-enable the skipped Diagram Editor empty state test,kumaradityaraj,,Tooling,Normal,,Future,,0.2,0.2,2026-12-12,,,
-1232,,https://github.com/quarkiverse/quarkus-flow/issues/1232,Fix native mode for DSL lambdas and workflow definition validation,mathecruz,,,,,,,,,2026-12-12,,,"NO_AREA, NO_PRIORITY, NO_MILESTONE, CHILDREN_STATUS"
 352,344,https://github.com/open-workflow-specification/editor/issues/352,feat: Run Task field coverage and functionality,handreyrc,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-12,,,
 351,344,https://github.com/open-workflow-specification/editor/issues/351,feat: Raise Task field coverage and functionality,handreyrc,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-12,,,
 349,344,https://github.com/open-workflow-specification/editor/issues/349,feat: For Task field coverage and functionality,handreyrc,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-12,,,
-1221,,https://github.com/quarkiverse/quarkus-flow/issues/1221,bug: Build failure after move to 1.5.0,mathecruz,,,,,2.0.0-CR2,,,,2026-12-12,,,"NO_ESTIMATE, NO_AREA, NO_PRIORITY, NO_TIME_SPENT"
 348,344,https://github.com/open-workflow-specification/editor/issues/348,feat: Fork Task field coverage and functionality,handreyrc,,Tooling,Normal,,2026/Q4,S,0.2,0.2,2026-12-11,,,
 346,344,https://github.com/open-workflow-specification/editor/issues/346,feat: Do Task field coverage and functionality,lornakelly,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-11,,,
 347,344,https://github.com/open-workflow-specification/editor/issues/347,feat: Emit Task field coverage and functionality,lornakelly,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-11,,,
@@ -24,7 +31,6 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiativ
 602,344,https://github.com/open-workflow-specification/editor/issues/602,bug: Basic Authentication Policy Secret variant is not loaded properly in the form,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-11,,,
 610,,https://github.com/open-workflow-specification/editor/issues/610,feat: Hardcode diagram to read only in Dual editor,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-11,,,
 731,606,https://github.com/quarkiverse/quarkus-flow/issues/731,Improve OIDC implementation DX by delegating to quarkus-oidc-client,ricardozanini,,Runtimes,Blocker,,,M,0.4,1,2026-12-10,,,NO_MILESTONE
-633,606,https://github.com/quarkiverse/quarkus-flow/issues/633,[OIDC] Phase 0 — Validation & Proof of Concept,mathecruz,,Runtimes,Normal,,,M,0.4,0.3,2026-12-10,,,NO_MILESTONE
 607,606,https://github.com/quarkiverse/quarkus-flow/issues/607,ADR: Token Propagation and Exchange Design,ricardozanini,,Runtimes,Major,,,M,1,0.8,2026-12-10,,,NO_MILESTONE
 376,,https://github.com/quarkiverse/quarkus-flow/issues/376,Avoid hardcoding application URI in DevUIJsonRPCTest tests,mathecruz,,Runtimes,Major,,Future,M,1,0.2,2026-12-10,,,
 353,344,https://github.com/open-workflow-specification/editor/issues/353,feat: Set Task field coverage and functionality,lornakelly,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-10,,,

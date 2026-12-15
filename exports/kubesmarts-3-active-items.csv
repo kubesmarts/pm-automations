@@ -1,4 +1,6 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Status,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Remaining Work,Σ Estimate,Σ Time Spent,Σ Remaining Work,External Reference,Comments,Reporting Date,Alerts
+203,,https://github.com/kubesmarts/logic-apps/issues/203,Data Index model README lists a RESUMED instance status that does not exist,,In progress,,Docs,Normal,,v2.0.0-Beta2,,0.1,,,0.1,0,0,,,,
+202,,https://github.com/kubesmarts/logic-apps/issues/202,"Data Index: stable default ordering, on-demand task executions and count queries",mathecruz,Backlog,,,,,v2.0.0-Beta2,,0.6,,,0.6,0,0,,,2026-12-15,
 173,,https://github.com/kubesmarts/logic-apps/issues/173,Elasticsearch schema migrations (MODE 2),mathecruz,Backlog,,Runtimes,,,v2.0.0-Beta2,,0.8,,,0.8,0,0,,,2026-12-10,
 171,,https://github.com/kubesmarts/logic-apps/issues/171,Run db-migrator from the Helm chart,mathecruz,Backlog,,Docs,Normal,,v2.0.0-Beta2,,0.2,,,0.2,0,0,,,2026-12-10,
 170,,https://github.com/kubesmarts/logic-apps/issues/170,"Support OIDC, API key, and NONE security modes for Data Index",mathecruz,Backlog,,Cloud,Blocker,Serverless Logic,v2.0.0-Beta2,,1.2,,,1.2,0,0,,,2026-12-10,
@@ -8,8 +10,6 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Status,Type,Area,Priority,In
 120,,https://github.com/kubesmarts/logic-operator/issues/120,feat(runtime): Define how Kafka messaging is configured for LogicFlowRuntime workflows,wmedvede,Backlog,,Cloud,Major,Serverless Logic,v2.0.0-Beta3,,,,,0,0,0,,,2026-11-27,
 119,,https://github.com/kubesmarts/logic-operator/issues/119,Migrate NGINX Ingress to Gateway API,wmedvede,Backlog,,,,Serverless Logic,v2.0.0-Beta4,,,,,0,0,0,,,2026-11-25,
 118,,https://github.com/kubesmarts/logic-operator/issues/118,Support `-messaging` Quarkus Flow Runner,wmedvede,Backlog,,,,,v2.0.0-Beta4,,,,,0,0,0,,,2026-11-25,
-99,,https://github.com/kubesmarts/logic-operator/issues/99,README gateway ingress example uses `className` instead of `ingressClassName`,mathecruz,In progress,,Docs,Normal,,v2.0.0-Beta1,,0.1,0.1,,0.1,0.1,0,,,2026-12-12,"NO_REMAINING_WORK, REPO_ISSUE_CLOSED, PRS_CLOSED"
-88,,https://github.com/kubesmarts/logic-operator/issues/88,Follow up: collect Vector logs from multiple runtime namespaces,wmedvede,In progress,,Runtimes,Major,Serverless Logic,v2.0.0-Beta1,,0.2,0.4,,0.2,0.4,0,,,2026-12-12,"NO_REMAINING_WORK, REPO_ISSUE_CLOSED, PRS_CLOSED"
 84,,https://github.com/kubesmarts/logic-operator/issues/84,Secure /v1/definitions on the workflow gateway (OIDC / API_KEY + Kubernetes auth),ricardozanini,Backlog,,Cloud,Major,Serverless Logic,v2.0.0-Beta2,,0.5,,,0.5,0,0,,,2026-11-09,
 77,,https://github.com/kubesmarts/logic-operator/issues/77,Build a reusable framework for end-to-end tests,,Backlog,,Cloud,Normal,Serverless Logic,v2.0.0-Beta2,,2,,,2,0,0,,,,
 57,,https://github.com/kubesmarts/logic-operator/issues/57,Per-Version Health Tracking & Status,wmedvede,Backlog,,Cloud,Normal,Serverless Logic,v2.0.0-CR1,,1,,1,1,0,1,,,2026-12-03,
@@ -26,9 +26,9 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Status,Type,Area,Priority,In
 12,,https://github.com/kubesmarts/logic-consoles/issues/12,"feat(topology): distinct shapes, colors, and labels per node kind in the topology canvas",,Backlog,,Tooling,,Serverless Logic,v2.0.0-Beta3,,,,,0,0,0,,,,
 11,,https://github.com/kubesmarts/logic-consoles/issues/11,fix(instances): instance detail drawer does not show errors for FAULTED instances,,Backlog,,Tooling,,Serverless Logic,v2.0.0-Beta3,,,,,0,0,0,,,,
 10,,https://github.com/kubesmarts/logic-consoles/issues/10,"feat(topology): show clickable endpoint URLs for Gateway, Data Index, and LogicFlowService nodes",,Backlog,,,,Serverless Logic,v2.0.0-Beta2,,,,,0,0,0,,,,
-4,1,https://github.com/open-workflow-specification/migration-tool/issues/4,Add comprehensive set of test using SDK examples to verify tool is working,,Next,,Tooling,Major,,v2.0.0-Beta1,,0.8,,,0.8,0,0,,,,
+4,1,https://github.com/open-workflow-specification/migration-tool/issues/4,Add comprehensive set of test using SDK examples to verify tool is working,skavgou,Next,,Tooling,Major,,v2.0.0-Beta1,,0.8,,,0.8,0,0,,,2026-12-15,
 4,2,https://github.com/kubesmarts/logic-consoles/issues/4,feat: Repository Scaffolding and Development Infrastructure,,Backlog,,,,,v2.0.0-CR1,,,,,0,0,0,,,,
 3,2,https://github.com/kubesmarts/logic-consoles/issues/3,POC: OpenShift Console Dynamic Plugin for Logic Operator,,Backlog,,,,,v2.0.0-CR1,,,,,0,0,0,,,,
 2,1,https://github.com/open-workflow-specification/migration-tool/issues/2,Population of initial version of the migration tool,skavgou,In review,,Tooling,Critical,,v2.0.0-Beta1,,0.8,,0,0.8,0,0,,,2026-11-10,
 2,,https://github.com/kubesmarts/logic-consoles/issues/2,[EPIC]: Authoring Console in OpenShift web console MVP,lornakelly,Backlog,,,,,v2.0.0-CR1,,,,,0,0,0,,,2026-11-14,
-1,,https://github.com/open-workflow-specification/migration-tool/issues/1,Create a migration tool the convert 0.8 workflows into 1.0 workflows,fjtirado,In progress,,Tooling,Critical,,v2.0.0-Beta1,,,,,1.6,0,0.8,,,2026-11-21,
+1,,https://github.com/open-workflow-specification/migration-tool/issues/1,Create a migration tool the convert 0.8 workflows into 1.0 workflows,fjtirado,In progress,,Tooling,Critical,,v2.0.0-Beta1,,,,,1.6,0,0.8,,,2026-11-21,CHILDREN_STATUS
