@@ -1,5 +1,7 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
-1232,,https://github.com/quarkiverse/quarkus-flow/issues/1232,Fix native mode for DSL lambdas and workflow definition validation,mathecruz,,Runtimes,Critical,,2.0.0-CR2,M,0.3,0.3,2026-12-15,,,CHILDREN_STATUS
+297,214,https://github.com/open-workflow-specification/editor/issues/297,feat: Implement Tab/Enter navigation and Cmd+Enter save shortcut,lornakelly,,Tooling,Normal,,2026/Q3,M,0.2,0.1,2026-12-16,,,
+1234,1232,https://github.com/quarkiverse/quarkus-flow/issues/1234,bug: NoSuchMethodException when using serializable lambda in classes outside Flow,mathecruz,,Runtimes,Critical,,2.0.0-CR2,M,0.4,0.3,2026-12-16,,,
+1232,,https://github.com/quarkiverse/quarkus-flow/issues/1232,Fix native mode for DSL lambdas and workflow definition validation,mathecruz,,Runtimes,Critical,,2.0.0-CR2,M,0.3,0.3,2026-12-15,,,
 1221,,https://github.com/quarkiverse/quarkus-flow/issues/1221,bug: Build failure after move to 1.5.0,mathecruz,,Runtimes,Critical,,2.0.0-CR2,S,0.2,0.2,2026-12-15,,,
 633,606,https://github.com/quarkiverse/quarkus-flow/issues/633,[OIDC] Phase 0 — Validation & Proof of Concept,mathecruz,,Runtimes,Normal,,Logic v2,M,0.4,0.3,2026-12-15,,,
 622,344,https://github.com/open-workflow-specification/editor/issues/622,bug: For task 'in' variants content is not handled properly,handreyrc,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-15,,,
@@ -8,6 +10,7 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiativ
 1904,,https://github.com/open-workflow-specification/sdk-java/issues/1904,DefaultResourceLoader: NullPointerException instead of a validation error for file: URIs without an absolute path,fjtirado,,Runtimes,Normal,,2.0.0-CR2,S,0.2,0.1,2026-12-15,,,
 603,344,https://github.com/open-workflow-specification/editor/issues/603,bug: setContent() does not cause opened side panel form content refresh,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-15,,,
 1913,,https://github.com/open-workflow-specification/sdk-java/issues/1913,JQExpressionFActory to accept EnvironmentBuilder rather than Environment supplier,fjtirado,,Runtimes,Major,,2.0.0-CR2,S,0.1,0.1,2026-12-15,,,
+1888,,https://github.com/open-workflow-specification/sdk-java/issues/1888,Event filter with CloudEvent extension attributes throws `IllegalArgumentException` and never matches,fjtirado,,Runtimes,Critical,,2.0.0-CR2,S,0.2,0.1,2026-12-15,,,NO_REMAINING_WORK
 480,,https://github.com/open-workflow-specification/editor/issues/480,docs: Blog post introducing the Text Editor and IntelliSense features,fantonangeli,,Tooling,Normal,,Future,M,0.4,0.4,2026-12-14,,,
 1048,,https://github.com/quarkiverse/quarkus-flow/issues/1048,Update example SQL after latest DB changes,gmunozfe,,Runtimes,Normal,,2.0.0,S,4,1,2026-12-14,,,
 604,344,https://github.com/open-workflow-specification/editor/issues/604,bug: Inconsistent metadata content handling,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-14,,,
