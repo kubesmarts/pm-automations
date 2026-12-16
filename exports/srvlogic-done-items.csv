@@ -1,5 +1,7 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
-1315,,https://redhat.atlassian.net/browse/SRVLOGIC-1315,Release OpenShift Serverless Logic 1.39.1 patch release,saumya1singh,Epic,Productization,Major,Serverless logic,1.39.1 OSL,,0.4,0.125,2026-12-16,,,NO_TIME_SPENT
+1315,,https://redhat.atlassian.net/browse/SRVLOGIC-1315,Release OpenShift Serverless Logic 1.39.1 patch release,saumya1singh,Epic,Productization,Major,Serverless logic,1.39.1 OSL,,0.4,0.125,2026-12-16,,,
+1335,,https://redhat.atlassian.net/browse/SRVLOGIC-1335,OSL 1.37.3 Respin for CVE,saumya1singh,Task,Productization,Critical,Serverless logic,1.37.3 OSL,,0.8,0.375,2026-12-16,,,
+1334,,https://redhat.atlassian.net/browse/SRVLOGIC-1334,OSL 1.38.1 Respin for CVE,saumya1singh,Task,Productization,Critical,Serverless logic,1.38.0 OSL,,0.8,0.25,2026-12-16,,,
 858,,https://redhat.atlassian.net/browse/SRVLOGIC-858,QE Verification of SRVLOGIC-758,gmunozfe,Task,QE,Major,Serverless logic,Future,,0.4,0.4,2026-12-14,,,
 1340,1315,https://redhat.atlassian.net/browse/SRVLOGIC-1340,Productization of KN cli artifacts image,saumya1singh,Task,Productization,Critical,Serverless logic,1.39.1 OSL,,0.125,0.1,2026-12-01,,,
 1329,,https://redhat.atlassian.net/browse/SRVLOGIC-1329,Review and fix vulnerability CVE-2026-114938,saumya1singh,Task,Runtimes,Critical,Serverless logic,1.37.3 OSL,,0.4,0.275,2026-12-01,,,
