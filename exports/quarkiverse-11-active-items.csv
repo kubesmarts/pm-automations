@@ -1,4 +1,5 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Status,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Remaining Work,Σ Estimate,Σ Time Spent,Σ Remaining Work,External Reference,Comments,Reporting Date,Alerts
+1918,,https://github.com/open-workflow-specification/sdk-java/issues/1918,Allow registering a workflow definition with a base directory for relative resources,mathecruz,In progress,,Runtimes,,,,,,,,,,,,,,
 1902,,https://github.com/open-workflow-specification/sdk-java/issues/1902,Provide alternative JQ implementation using Hyperfoil,fjtirado,Backlog,,Runtimes,Normal,,2.0.0-CR3,M,0.4,,,0.4,0,0,,,2026-12-10,
 1889,,https://github.com/open-workflow-specification/sdk-java/issues/1889,Event filter without `type` ignores its other attributes and matches every event,fjtirado,In progress,,Runtimes,Critical,,2.0.0-CR2,S,0.2,,,0.2,0,0,,,2026-12-15,NO_REMAINING_WORK
 1888,,https://github.com/open-workflow-specification/sdk-java/issues/1888,Event filter with CloudEvent extension attributes throws `IllegalArgumentException` and never matches,fjtirado,In review,,Runtimes,Critical,,2.0.0-CR2,S,0.2,0.1,,0.2,0.1,0,,,2026-12-15,NO_REMAINING_WORK
