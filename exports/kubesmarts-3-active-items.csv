@@ -1,5 +1,4 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Status,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Remaining Work,Σ Estimate,Σ Time Spent,Σ Remaining Work,External Reference,Comments,Reporting Date,Alerts
-203,,https://github.com/kubesmarts/logic-apps/issues/203,Data Index model README lists a RESUMED instance status that does not exist,,In progress,,Docs,Normal,,v2.0.0-Beta2,,0.1,,,0.1,0,0,,,,
 202,,https://github.com/kubesmarts/logic-apps/issues/202,"Data Index: stable default ordering, on-demand task executions and count queries",mathecruz,Backlog,,,,,v2.0.0-Beta2,,0.6,,,0.6,0,0,,,2026-12-15,
 173,,https://github.com/kubesmarts/logic-apps/issues/173,Elasticsearch schema migrations (MODE 2),mathecruz,Backlog,,Runtimes,,,v2.0.0-Beta2,,0.8,,,0.8,0,0,,,2026-12-10,
 171,,https://github.com/kubesmarts/logic-apps/issues/171,Run db-migrator from the Helm chart,mathecruz,Backlog,,Docs,Normal,,v2.0.0-Beta2,,0.2,,,0.2,0,0,,,2026-12-10,
