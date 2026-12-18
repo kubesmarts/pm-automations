@@ -1,12 +1,12 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Status,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Remaining Work,Σ Estimate,Σ Time Spent,Σ Remaining Work,External Reference,Comments,Reporting Date,Alerts
+1921,,https://github.com/open-workflow-specification/sdk-java/issues/1921,`until` is ignored in `schedule.on.any`,fjtirado,In review,,Runtimes,Major,,2.0.0-CR2,S,0.2,0.1,,0.2,0.1,0,,,2026-12-18,NO_REMAINING_WORK
 1902,,https://github.com/open-workflow-specification/sdk-java/issues/1902,Provide alternative JQ implementation using Hyperfoil,fjtirado,Backlog,,Runtimes,Normal,,2.0.0-CR3,M,0.4,,,0.4,0,0,,,2026-12-10,
-1889,,https://github.com/open-workflow-specification/sdk-java/issues/1889,Event filter without `type` ignores its other attributes and matches every event,fjtirado,In progress,,Runtimes,Critical,,2.0.0-CR2,S,0.2,,,0.2,0,0,,,2026-12-15,NO_REMAINING_WORK
 1871,,https://github.com/open-workflow-specification/sdk-java/issues/1871,try / task timeouts do not cancel the work still running in the abandoned subtree,fjtirado,Next,,Runtimes,Major,,2.0.0-CR2,M,0.6,,,0.6,0,0,,,2026-12-10,
 1613,,https://github.com/open-workflow-specification/sdk-java/issues/1613,Improve Json serialization for Collection interfaces,fjtirado,Backlog,,Runtimes,Minor,,2026/Q4,M,0.5,,0.4,0.5,0,0.4,,,2026-10-20,
 1607,,https://github.com/open-workflow-specification/sdk-java/issues/1607,Implement async call,mathecruz,In progress,,Runtimes,Major,,2026/Q3,,2,0.4,1.6,2,0.4,1.6,,,2026-08-14,
 1606,,https://github.com/open-workflow-specification/sdk-java/issues/1606,Implement MCP section of the spec,,In progress,,Runtimes,Minor,,2026/Q4,M,1,,0.8,1,0,0.8,,,2026-12-04,
 1485,,https://github.com/open-workflow-specification/sdk-java/issues/1485,Handle missing a2a operations,fjtirado,Backlog,,Runtimes,,,2026/Q4,S,,,,0,0,0,,,2026-08-12,
-1255,,https://github.com/quarkiverse/quarkus-flow/issues/1255,"bug: Agroal ""open connection"" warning in quarkus-flow-jpa",mathecruz,In progress,,,,,,,,,,0,0,0,,,2026-12-17,"NO_ESTIMATE, NO_REMAINING_WORK, NO_AREA, NO_PRIORITY, NO_MILESTONE"
+1258,,https://github.com/quarkiverse/quarkus-flow/issues/1258,feat: emit workflowNamespace in structured logging task events,mathecruz,Backlog,,,,,Logic v2,,,,,0,0,0,,,2026-12-18,
 1249,1243,https://github.com/quarkiverse/quarkus-flow/issues/1249,Runner scans ConfigMap files three times with follow-symlinks=true,,Backlog,,,,,Logic v2,,,,,0,0,0,,,,
 1248,1243,https://github.com/quarkiverse/quarkus-flow/issues/1248,Runner file watcher retries failing files on every poll after a ConfigMap update,,Backlog,,,,,Logic v2,,,,,0,0,0,,,,
 1247,1243,https://github.com/quarkiverse/quarkus-flow/issues/1247,Runner should not parse non-workflow JSON/YAML files as workflow definitions,,Backlog,,,,,Logic v2,,,,,0,0,0,,,,
@@ -17,17 +17,15 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Status,Type,Area,Priority,In
 1226,671,https://github.com/quarkiverse/quarkus-flow/issues/1226,[OIDC] Cache exchanged tokens per subject and renew them with a refresh token,mathecruz,Backlog,,,,,Logic v2,,,,,0,0,0,,,2026-12-10,
 1225,671,https://github.com/quarkiverse/quarkus-flow/issues/1225,[OIDC] Propagate the caller's token unchanged to downstream services,mathecruz,Backlog,,,,,Logic v2,,,,,0,0,0,,,2026-12-10,
 1224,671,https://github.com/quarkiverse/quarkus-flow/issues/1224,[OIDC] Cache client-credentials tokens per workflow instance with proactive refresh,mathecruz,Backlog,,,,,Logic v2,,,,,0,0,0,,,2026-12-10,
-1223,671,https://github.com/quarkiverse/quarkus-flow/issues/1223,[OIDC] Source the subject token from workflow input or the caller's SecurityIdentity,mathecruz,In progress,,Runtimes,Major,,Logic v2,,0.6,0.5,,0.6,0.5,0,,,2026-12-15,NO_REMAINING_WORK
+1223,671,https://github.com/quarkiverse/quarkus-flow/issues/1223,[OIDC] Source the subject token from workflow input or the caller's SecurityIdentity,mathecruz,In review,,Runtimes,Major,,Logic v2,L,0.6,0.5,,0.6,0.5,0,,,2026-12-18,NO_REMAINING_WORK
 1214,,https://github.com/quarkiverse/quarkus-flow/issues/1214,lang4jchain agents are not longer generating opentelemetry  spans after 4.0 migration,wmedvede,Backlog,,,,,2.0.0-CR2,,,,,0,0,0,,,2026-12-05,
 1213,,https://github.com/quarkiverse/quarkus-flow/issues/1213,Don't retry or count client errors (4xx) in the HTTP circuit breaker,,Backlog,,,,,Logic v2,,0.6,,,0.6,0,0,,,,
 1211,,https://github.com/quarkiverse/quarkus-flow/issues/1211,Encrypt sensitive workflow data in persistence storage,,Backlog,,,,,Logic v2,,0.4,,,0.4,0,0,,,,
 1210,,https://github.com/quarkiverse/quarkus-flow/issues/1210,Mask sensitive workflow data in logs and lifecycle events,,Backlog,,,,,Logic v2,,0.8,,,0.8,0,0,,,,
 1208,,https://github.com/quarkiverse/quarkus-flow/issues/1208,Route event types to user-configured SmallRye channels by channel name,fjtirado,Backlog,,Runtimes,Major,,Logic v2,M,0.6,,,0.6,0,0,,,2026-12-10,
 1192,619,https://github.com/quarkiverse/quarkus-flow/issues/1192,feat: invoke registered CDI workflow functions from YAML definitions,fjtirado,Backlog,,Runtimes,Major,,2.0.0-CR3,M,0.6,,,0.6,0,0,,,2026-12-10,
-1176,,https://github.com/quarkiverse/quarkus-flow/issues/1176,Allow registering `ClientRequestFilter`s on the Quarkus Flow HTTP clients (needed for AWS SigV4),mathecruz,In progress,,Cloud,Normal,,2.0.0-CR3,,0.6,,,0.6,0,0,,,2026-12-15,NO_REMAINING_WORK
 1156,,https://github.com/quarkiverse/quarkus-flow/issues/1156,bug: Monaco search tools messages are visible outside the Dev UI Text Editor,fantonangeli,Next,,Tooling,Normal,,Future,M,0.4,0,0.4,0.4,0,0.4,,,2026-11-13,
 1146,,https://github.com/quarkiverse/quarkus-flow/issues/1146,feat: Support YAML workflow definitions in the Dev UI for the OWS Editor,fantonangeli,Next,,Tooling,Normal,,Future,M,1,0,1,1,0,1,,,2026-11-24,
-1089,,https://github.com/quarkiverse/quarkus-flow/issues/1089,bug: TLS handshake issue retrieving remote Openapi spec,mathecruz,Backlog,,Runtimes,Critical,,2.0.0-CR2,,0.4,,,0.4,0,0,,,2026-12-02,
 1083,,https://github.com/quarkiverse/quarkus-flow/issues/1083,bug: Diagnostic hover messages are not visible in the Dev UI OWS Text Editor Issue type: Bug,fantonangeli,In review,,Tooling,Blocker,,Future,M,1,0.1,1,1,0.1,1,,,2026-11-24,
 1073,,https://github.com/quarkiverse/quarkus-flow/issues/1073,feat: Review short term fix for the end the workflow span ending when a waiting instance is cancelled,wmedvede,Backlog,,,,,2.0.0-CR2,,,,,0,0,0,,,2026-12-02,
 1071,,https://github.com/quarkiverse/quarkus-flow/issues/1071,"bug: HTTP, OpenAPI and gRPC call task spans are not children of their task span",,In progress,,,,,2.0.0-CR2,,,,,0,0,0,,,,
@@ -35,9 +33,9 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Status,Type,Area,Priority,In
 909,,https://github.com/quarkiverse/quarkus-flow/issues/909,DevUI: allow triggering a workflow via CloudEvent (for schedule.on event-driven workflows),mathecruz,Backlog,,Tooling,Normal,,2.0.0-CR3,,1,,,1,0,0,,,2026-12-02,
 874,,https://github.com/quarkiverse/quarkus-flow/issues/874,Race condition in WorkflowInstrumentationContext.findEnclosingParentContext() causes NPE,wmedvede,Backlog,,,,,2.0.0-CR2,,,,,0,0,0,,,2026-12-07,
 811,,https://github.com/quarkiverse/quarkus-flow/issues/811,feat: Bump diagram editor package,lornakelly,Next,,Tooling,Critical,,Future,S,0.2,,0.2,0.2,0,0.2,,,2026-11-25,
-671,606,https://github.com/quarkiverse/quarkus-flow/issues/671,"[OIDC] Phase 1: Token propagation, token exchange caching/lifecycle and proactive refresh",mathecruz,In progress,,Runtimes,Major,,Logic v2,L,0,,0,0.6,0.5,0.1,,,2026-12-10,CHILDREN_STATUS
+671,606,https://github.com/quarkiverse/quarkus-flow/issues/671,"[OIDC] Phase 1: Token propagation, token exchange caching/lifecycle and proactive refresh",mathecruz,In progress,,Runtimes,Major,,Logic v2,L,0,0,0,0.6,0.5,0.1,,,2026-12-18,CHILDREN_STATUS
 630,,https://github.com/quarkiverse/quarkus-flow/issues/630,"`@ScheduleOn`: support the full spec event consumption strategy, event filters, and correlation",mathecruz,Backlog,,Runtimes,Normal,,2.0.0-CR3,,1,,,1,0,0,,,2026-12-02,
-609,258,https://github.com/open-workflow-specification/editor/issues/609,Task: Design and UX,lornakelly,In progress,,Tooling,Major,,Future,L,1,,1,1,0,1,,,2026-12-15,
+609,258,https://github.com/open-workflow-specification/editor/issues/609,Task: Design and UX,lornakelly,In progress,,Tooling,Major,,Future,L,1,0.4,0.6,1,0.4,0.6,,,2026-12-18,
 606,,https://github.com/quarkiverse/quarkus-flow/issues/606,Epic: OIDC Token Propagation and Exchange,mathecruz,Next,,Runtimes,Major,,Logic v2,XL,0,,,2.4,2.6,0.1,,,2026-12-10,
 523,,https://github.com/open-workflow-specification/editor/issues/523,feat: Remove yaml-language-server override after Volar update,kumaradityaraj,Next,,Tooling,Minor,,Future,,0.2,,0.2,0.2,0,0.2,,,2026-11-07,
 508,,https://github.com/open-workflow-specification/editor/issues/508,chore: Upgrade TypeScript to 7 once supported by Volar,kumaradityaraj,Next,,Tooling,Minor,,Future,XS,0.1,,0.1,0.1,0,0.1,,,2026-10-30,
@@ -46,14 +44,15 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Status,Type,Area,Priority,In
 487,,https://github.com/quarkiverse/quarkus-flow/issues/487,docs: Expand Java DLS Cookbook with additional examples,domhanak,Backlog,,Docs,Major,,2.0.0-CR3,M,0.6,,0.6,0.6,0,0.6,,,2026-12-02,
 485,,https://github.com/open-workflow-specification/editor/issues/485,bug: Investigate inconsistent E2E test execution,handreyrc,Next,,Tooling,Normal,,2026/Q4,S,0.1,,0.1,0.1,0,0.1,,,2026-10-16,
 469,,https://github.com/quarkiverse/quarkus-flow/issues/469,feat: Test Framework for Workflow Event Assertions,mathecruz,Next,,Runtimes,Normal,,Future,,1.6,0.6,,1.6,0.6,0,,,2026-11-24,
-316,258,https://github.com/open-workflow-specification/editor/issues/316,task: Breakdown feature into tickets and estimate,lornakelly,In progress,,Tooling,Major,,Future,M,0.8,,0.8,0.8,0,0.8,,,2026-12-10,
+316,258,https://github.com/open-workflow-specification/editor/issues/316,task: Breakdown feature into tickets and estimate,lornakelly,In progress,,Tooling,Major,,Future,M,0.8,0.4,0.4,0.8,0.4,0.4,,,2026-12-18,
 270,,https://github.com/open-workflow-specification/editor/issues/270,feat:  Optimise bundle size for the Monaco text pane before release,fantonangeli,Next,,Tooling,Minor,,Future,M,0.4,,0.4,0.4,0,0.4,,,2026-11-19,
-256,214,https://github.com/open-workflow-specification/editor/issues/256,feat: Release updated package on npm,lornakelly,Next,,Tooling,Normal,,2026/Q4,M,0.2,0,0.2,0.2,0,0.2,,,2026-11-12,
-252,214,https://github.com/open-workflow-specification/editor/issues/252,feat: Review and increase E2E test coverage,handreyrc,Next,,Tooling,Minor,,2026/Q4,M,0.2,0,0.2,0.2,0,0.2,,,2026-11-12,
-251,214,https://github.com/open-workflow-specification/editor/issues/251,feat: Review and increase unit test coverage,handreyrc,In progress,,Tooling,Minor,,2026/Q4,M,0.2,0,0.2,0.2,0,0.2,,,2026-12-15,
+258,,https://github.com/open-workflow-specification/editor/issues/258,Epic: Milestone 3 - Build & wire the workflow,lornakelly,In progress,,Tooling,Critical,,Future,XL,0,,0,12.9,2,10.9,,This is a rough draft of work for now,2026-12-18,
+256,214,https://github.com/open-workflow-specification/editor/issues/256,feat: Release updated package on npm,lornakelly,In progress,,Tooling,Normal,,2026/Q4,M,0.2,0,0.2,0.2,0,0.2,,,2026-12-18,
+252,214,https://github.com/open-workflow-specification/editor/issues/252,feat: Review and increase E2E test coverage,handreyrc,In progress,,Tooling,Minor,,Future,M,0.2,0,0.2,0.2,0,0.2,,,2026-12-18,
+251,214,https://github.com/open-workflow-specification/editor/issues/251,feat: Review and increase unit test coverage,handreyrc,In review,,Tooling,Minor,,Future,M,0.2,0.2,0,0.2,0.2,0,,,2026-12-18,
 250,214,https://github.com/open-workflow-specification/editor/issues/250,feat: Review & improve documentation before release,kumaradityaraj,In progress,,Tooling,Minor,,2026/Q4,S,0.2,0,0.2,0.2,0,0.2,,,2026-12-15,
 248,214,https://github.com/open-workflow-specification/editor/issues/248,Blog: Milestone 2 release announcement,lornakelly,In review,,Tooling,Normal,,2026/Q4,S,0.1,0.1,0,0.1,0.1,0,,,2026-12-17,
 231,207,https://github.com/open-workflow-specification/editor/issues/231,feat: Review & improve documentation ,kumaradityaraj,Next,,Tooling,Minor,,2026/Q4,S,0.2,,0.2,0.2,0,0.2,,,2026-11-12,
 228,207,https://github.com/open-workflow-specification/editor/issues/228,Evaluate Schema-driven autocomplete / IntelliSense,kumaradityaraj,In progress,,Tooling,Normal,,2026/Q4,M,0.2,,0.2,0.2,0,0.2,,This is dependant on what volar is capable of which we will discover as we implement,2026-11-21,
-214,,https://github.com/open-workflow-specification/editor/issues/214,Epic: Milestone 2 - Edit a node,lornakelly,In progress,,Tooling,Critical,,2026/Q4,L,0,0,0,16.9,16.6,0.8,,Still adding tickets so estimate not final,2026-09-10,
+214,,https://github.com/open-workflow-specification/editor/issues/214,Epic: Milestone 2 - Edit a node,lornakelly,In progress,,Tooling,Critical,,2026/Q4,L,0,0,0,16.9,16.8,0.6,,Still adding tickets so estimate not final,2026-09-10,
 207,,https://github.com/open-workflow-specification/editor/issues/207,Epic: Milestone 1 - Side-by-side text + diagram,lornakelly,In progress,,Tooling,Critical,,2026/Q4,XL,0,0,0,12.9,11,0.4,,Still adding tickets so estimate not final,2026-09-22,
