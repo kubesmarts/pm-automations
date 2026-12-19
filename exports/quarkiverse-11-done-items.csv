@@ -1,4 +1,10 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
+731,606,https://github.com/quarkiverse/quarkus-flow/issues/731,Improve OIDC implementation DX by delegating to quarkus-oidc-client,ricardozanini,,Runtimes,Blocker,,Logic v2,M,0.4,1,2026-12-19,,,
+607,606,https://github.com/quarkiverse/quarkus-flow/issues/607,ADR: Token Propagation and Exchange Design,ricardozanini,,Runtimes,Major,,Logic v2,M,1,0.8,2026-12-19,,,
+251,214,https://github.com/open-workflow-specification/editor/issues/251,feat: Review and increase unit test coverage,handreyrc,,Tooling,Minor,,Future,M,0.2,0.2,2026-12-19,,,
+248,214,https://github.com/open-workflow-specification/editor/issues/248,Blog: Milestone 2 release announcement,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-19,,,
+256,214,https://github.com/open-workflow-specification/editor/issues/256,feat: Release updated package on npm,lornakelly,,Tooling,Normal,,2026/Q4,M,0.2,0.1,2026-12-19,,,
+449,,https://github.com/open-workflow-specification/editor/issues/449,feat: Rename diagram editor folder,lornakelly,,Tooling,Minor,,Future,XS,0.1,0.1,2026-12-19,,,
 1918,,https://github.com/open-workflow-specification/sdk-java/issues/1918,Allow registering a workflow definition with a base directory for relative resources,mathecruz,,Runtimes,Major,,Logic v2,S,0.2,0.2,2026-12-18,,,
 1089,,https://github.com/quarkiverse/quarkus-flow/issues/1089,bug: TLS handshake issue retrieving remote Openapi spec,"mathecruz,fjtirado",,Runtimes,Critical,,2.0.0-CR2,,0.4,,2026-12-18,,,NO_TIME_SPENT
 1176,,https://github.com/quarkiverse/quarkus-flow/issues/1176,Allow registering `ClientRequestFilter`s on the Quarkus Flow HTTP clients (needed for AWS SigV4),mathecruz,,Cloud,Normal,,2.0.0-CR3,M,0.6,0.4,2026-12-18,,,
@@ -40,8 +46,6 @@ Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiativ
 1870,,https://github.com/open-workflow-specification/sdk-java/issues/1870,URI template in event filter `source` throws `UnsupportedOperationException`,fjtirado,,Runtimes,Normal,,2.0.0-CR2,S,0.1,,2026-12-11,,,NO_TIME_SPENT
 602,344,https://github.com/open-workflow-specification/editor/issues/602,bug: Basic Authentication Policy Secret variant is not loaded properly in the form,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-11,,,
 610,,https://github.com/open-workflow-specification/editor/issues/610,feat: Hardcode diagram to read only in Dual editor,lornakelly,,Tooling,Normal,,2026/Q4,S,0.1,0.1,2026-12-11,,,
-731,606,https://github.com/quarkiverse/quarkus-flow/issues/731,Improve OIDC implementation DX by delegating to quarkus-oidc-client,ricardozanini,,Runtimes,Blocker,,,M,0.4,1,2026-12-10,,,NO_MILESTONE
-607,606,https://github.com/quarkiverse/quarkus-flow/issues/607,ADR: Token Propagation and Exchange Design,ricardozanini,,Runtimes,Major,,,M,1,0.8,2026-12-10,,,NO_MILESTONE
 376,,https://github.com/quarkiverse/quarkus-flow/issues/376,Avoid hardcoding application URI in DevUIJsonRPCTest tests,mathecruz,,Runtimes,Major,,Future,M,1,0.2,2026-12-10,,,
 353,344,https://github.com/open-workflow-specification/editor/issues/353,feat: Set Task field coverage and functionality,lornakelly,,Tooling,Normal,,2026/Q4,S,0.2,0.1,2026-12-10,,,
 1901,,https://github.com/open-workflow-specification/sdk-java/issues/1901,Convert lambda to method reference when possible.,fjtirado,,Runtimes,Minor,,2.0.0-CR2,S,0.1,0.1,2026-12-10,,,NO_DESCRIPTION
