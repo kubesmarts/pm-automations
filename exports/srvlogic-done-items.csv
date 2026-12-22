@@ -1,4 +1,5 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
+1393,,https://redhat.atlassian.net/browse/SRVLOGIC-1393,Publish KCS article to mitigate CVE-2026-133354 / RHSB-2026-022,wmedvede,Task,,Blocker,Serverless Logic,1.37.2 OSL,,0,0,2026-12-22,,,
 1316,1315,https://redhat.atlassian.net/browse/SRVLOGIC-1316,Build 1.39.1 PNC CR1 artifacts,saumya1singh,Task,Productization,Major,Serverless Logic,1.39.1 OSL,,0.6,0.475,2026-12-18,,,
 1334,,https://redhat.atlassian.net/browse/SRVLOGIC-1334,OSL 1.38.1 Respin for CVE,saumya1singh,Task,Productization,Critical,Serverless Logic,1.38.1 OSL,,0.8,0.25,2026-12-17,,,
 1315,,https://redhat.atlassian.net/browse/SRVLOGIC-1315,Release OpenShift Serverless Logic 1.39.1 patch release,saumya1singh,Epic,Productization,Major,Serverless Logic,1.39.1 OSL,,0.4,0.125,2026-12-17,,,
