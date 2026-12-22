@@ -1,4 +1,7 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
+252,214,https://github.com/open-workflow-specification/editor/issues/252,feat: Review and increase E2E test coverage,handreyrc,,Tooling,Minor,,Future,M,0.2,0.2,2026-12-22,,,
+485,,https://github.com/open-workflow-specification/editor/issues/485,bug: Investigate inconsistent E2E test execution,handreyrc,,Tooling,Normal,,Future,S,0.1,0.1,2026-12-22,,,
+1214,,https://github.com/quarkiverse/quarkus-flow/issues/1214,lang4jchain agents are not longer generating opentelemetry  spans after 4.0 migration,wmedvede,,,,,2.0.0-CR2,,,,2026-12-22,,,"NO_ESTIMATE, NO_AREA, NO_PRIORITY, NO_TIME_SPENT"
 731,606,https://github.com/quarkiverse/quarkus-flow/issues/731,Improve OIDC implementation DX by delegating to quarkus-oidc-client,ricardozanini,,Runtimes,Blocker,,Logic v2,M,0.4,1,2026-12-19,,,
 607,606,https://github.com/quarkiverse/quarkus-flow/issues/607,ADR: Token Propagation and Exchange Design,ricardozanini,,Runtimes,Major,,Logic v2,M,1,0.8,2026-12-19,,,
 251,214,https://github.com/open-workflow-specification/editor/issues/251,feat: Review and increase unit test coverage,handreyrc,,Tooling,Minor,,Future,M,0.2,0.2,2026-12-19,,,
