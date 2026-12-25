@@ -1,4 +1,5 @@
 Issue Number,Parent Issue,Issue URL,Title,Assignees,Type,Area,Priority,Initiative,Target Milestone,Size,Estimate,Time Spent,Reporting Date,External Reference,Comments,Alerts
+1390,,https://redhat.atlassian.net/browse/SRVLOGIC-1390,Analyze and remediate cve-2026-133354 for logic-operator,wmedvede,Task,Cloud,Critical,Serverless Logic,1.40.0 OSL,,1,1.25,2026-12-25,,,
 1393,,https://redhat.atlassian.net/browse/SRVLOGIC-1393,Publish KCS article to mitigate CVE-2026-133354 / RHSB-2026-022,wmedvede,Task,,Blocker,Serverless Logic,1.37.2 OSL,,0,0,2026-12-23,,,"NO_COMPONENT, NO_ESTIMATE, NO_TIME_SPENT"
 1316,1315,https://redhat.atlassian.net/browse/SRVLOGIC-1316,Build 1.39.1 PNC CR1 artifacts,saumya1singh,Task,Productization,Major,Serverless Logic,1.39.1 OSL,,0.6,0.475,2026-12-18,,,
 1334,,https://redhat.atlassian.net/browse/SRVLOGIC-1334,OSL 1.38.1 Respin for CVE,saumya1singh,Task,Productization,Critical,Serverless Logic,1.38.1 OSL,,0.8,0.25,2026-12-17,,,
